@@ -1,7 +1,5 @@
 # CV – Daniel Brobäck
 
-Adress: Stångörsgatan 16, 74231 Östhammar  
-Telefon: 073 847 8484  
 E‑post: hej@danielbroback.se  
 LinkedIn: https://linkedin.com/in/danielbroback (linkedin.com in Bing)  
 Hemsida: https://danielbroback.se/
